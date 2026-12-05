@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduResearch Portal — Educational & Research Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Prepared Google AdSense Script Placeholder -->
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+</head>
+<body>
+
+    <!-- Top Advertisement Banner -->
+    <div class="ad-container ad-top-banner">
+        <div class="ad-placeholder">
+            <span class="ad-label">Advertisement</span>
+            <div class="ad-content-box">Google AdSense 728x90 Top Leaderboard Space</div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#home" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                <span>EduResearch</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-page="home">Home</a>
+                <a href="#research" class="nav-link" data-page="research">Research Papers</a>
+                <a href="#articles" class="nav-link" data-page="articles">Articles</a>
+                <a href="#resources" class="nav-link" data-page="resources">Resources</a>
+                <a href="#about" class="nav-link" data-page="about">About Us</a>
+                <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search research, articles..." aria-label="Search">
+                    <button id="searchBtn" aria-label="Submit Search">🔍</button>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container Layout -->
+    <div class="container main-layout">
+        <main class="main-content">
+
+            <!-- HOME PAGE -->
+            <section id="page-home" class="page-section active">
+                <div class="hero">
+                    <h1>Open Educational & Academic Research Hub</h1>
+                    <p>Discover peer-reviewed papers, comprehensive learning guides, interactive educational tools, and open science publications.</p>
+                    <div class="hero-buttons">
+                        <a href="#research" class="btn btn-primary">Browse Research Papers</a>
+                        <a href="#articles" class="btn btn-secondary">Read Educational Articles</a>
+                    </div>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <div class="stat-num">1,250+</div>
+                        <div class="stat-desc">Research Papers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">450+</div>
+                        <div class="stat-desc">Educational Articles</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">80+</div>
+                        <div class="stat-desc">Learning Modules</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">50k+</div>
+                        <div class="stat-desc">Monthly Readers</div>
+                    </div>
+                </div>
+
+                <!-- Inline Ad Space -->
+                <div class="ad-container ad-inline">
+                    <div class="ad-placeholder">
+                        <span class="ad-label">Advertisement</span>
+                        <div class="ad-content-box">Google AdSense 728x90 / Responsive Banner Space</div>
+                    </div>
+                </div>
+
+                <!-- Featured Research Papers -->
+                <div class="section-header">
+                    <h2>Featured Research Papers</h2>
+                    <a href="#research" class="view-all">View All Papers →</a>
+                </div>
+                <div class="cards-grid" id="featured-papers-grid">
+                    <!-- Populated by JS -->
+                </div>
+
+                <!-- Featured Educational Articles -->
+                <div class="section-header" style="margin-top: 2.5rem;">
+                    <h2>Latest Educational Articles</h2>
+                    <a href="#articles" class="view-all">View All Articles →</a>
+                </div>
+                <div class="cards-grid" id="featured-articles-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- RESEARCH PAPERS PAGE -->
+            <section id="page-research" class="page-section">
+                <div class="page-header">
+                    <h1>Research Papers Library</h1>
+                    <p>Access curated open-access research across Computer Science, Neuroscience, Quantum Computing, and Environmental Studies.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Fields</button>
+                    <button class="filter-btn" data-filter="AI & ML">AI & Machine Learning</button>
+                    <button class="filter-btn" data-filter="Neuroscience">Neuroscience</button>
+                    <button class="filter-btn" data-filter="Quantum Physics">Quantum Physics</button>
+                    <button class="filter-btn" data-filter="Climate Science">Climate Science</button>
+                </div>
+
+                <div class="cards-grid" id="all-research-grid">
+                    <!-- Populated by JS -->
+                </div>
+
+                <!-- Inline Ad Space inside Research -->
+                <div class="ad-container ad-inline">
+                    <div class="ad-placeholder">
+                        <span class="ad-label">Advertisement</span>
+                        <div class="ad-content-box">Google AdSense Responsive Native Ad Space</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ARTICLES PAGE -->
+            <section id="page-articles" class="page-section">
+                <div class="page-header">
+                    <h1>Educational Articles & Guides</h1>
+                    <p>In-depth explanations of complex concepts tailored for students, researchers, and lifelong learners.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <button class="filter-btn-art active" data-filter="all">All Topics</button>
+                    <button class="filter-btn-art" data-filter="Data Science">Data Science</button>
+                    <button class="filter-btn-art" data-filter="Biology">Biology</button>
+                    <button class="filter-btn-art" data-filter="Mathematics">Mathematics</button>
+                    <button class="filter-btn-art" data-filter="Study Skills">Study Skills</button>
+                </div>
+
+                <div class="cards-grid" id="all-articles-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- LEARNING RESOURCES PAGE -->
+            <section id="page-resources" class="page-section">
+                <div class="page-header">
+                    <h1>Learning Resources & Interactive Tools</h1>
+                    <p>Free datasets, interactive simulators, code repositories, and cheat sheets for research and study.</p>
+                </div>
+
+                <div class="resources-grid" id="resources-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- PAPER/ARTICLE DETAIL VIEW PAGE -->
+            <section id="page-detail" class="page-section">
+                <button id="backBtn" class="btn btn-outline" style="margin-bottom: 1.5rem;">← Back</button>
+                <article class="detail-content" id="detailArticle">
+                    <!-- Detail content populated by JS -->
+                </article>
+                <div class="ad-container ad-inline" style="margin-top: 2rem;">
+                    <div class="ad-placeholder">
+                        <span class="ad-label">Advertisement</span>
+                        <div class="ad-content-box">Google AdSense 300x250 Article Bottom Ad</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT US PAGE -->
+            <section id="page-about" class="page-section">
+                <div class="page-header">
+                    <h1>About EduResearch Portal</h1>
+                    <p>Democratizing access to scientific research and high-quality educational materials worldwide.</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-card">
+                        <h2>Our Mission</h2>
+                        <p>We aim to bridge the gap between complex academic literature and eager learners worldwide. By indexing open-access papers, translating findings into actionable educational guides, and developing free tools, we make learning accessible to all.</p>
+                    </div>
+                    <div class="about-card">
+                        <h2>Our Team</h2>
+                        <p>EduResearch Portal was founded by a global team of university researchers, educators, and software engineers dedicated to open science, peer transparency, and lifelong learning.</p>
+                    </div>
+                    <div class="about-card">
+                        <h2>Content Integrity & Open Access</h2>
+                        <p>All materials hosted or summarized on EduResearch Portal adhere to open access guidelines and Creative Commons licensing. Demonstrational datasets and peer review metrics are updated continuously.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT US PAGE -->
+            <section id="page-contact" class="page-section">
+                <div class="page-header">
+                    <h1>Contact & Inquiries</h1>
+                    <p>Have questions, paper submissions, or collaboration requests? Reach out to our team.</p>
+                </div>
+                <div class="contact-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" required placeholder="Dr. Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" required placeholder="jane.doe@university.edu">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <select id="contactSubject">
+                                <option value="general">General Inquiry</option>
+                                <option value="submission">Research Paper Submission</option>
+                                <option value="feedback">Educational Content Feedback</option>
+                                <option value="partnership">AdSense & Institutional Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" rows="5" required placeholder="Type your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Contact Details</h3>
+                        <p><strong>Email:</strong> contact@eduresearch-portal.org</p>
+                        <p><strong>Office:</strong> Science Innovation Lab, Suite 402, Cambridge, MA</p>
+                        <p><strong>Office Hours:</strong> Mon - Fri, 9:00 AM - 5:00 PM EST</p>
+                        <div class="demo-notice">
+                            <strong>Note:</strong> This is a demonstration website instance. Form submissions will simulate sending instantly.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEARCH RESULTS PAGE -->
+            <section id="page-search" class="page-section">
+                <div class="page-header">
+                    <h1>Search Results</h1>
+                    <p id="searchSummary">Showing results for your search query...</p>
+                </div>
+                <div class="cards-grid" id="searchResultsGrid"></div>
+            </section>
+
+        </main>
+
+        <!-- Right Sidebar (AdSense Space & Highlights) -->
+        <aside class="sidebar">
+            <!-- Sidebar Google AdSense Box #1 -->
+            <div class="ad-container ad-sidebar">
+                <div class="ad-placeholder">
+                    <span class="ad-label">Advertisement</span>
+                    <div class="ad-content-box">Google AdSense 300x250 Medium Rectangle</div>
+                </div>
+            </div>
+
+            <!-- Trending Topics -->
+            <div class="sidebar-widget">
+                <h3>Trending Topics</h3>
+                <ul class="widget-list">
+                    <li><a href="#research" onclick="filterByTopic('AI & ML')">🤖 Transformers & LLM Architectures</a></li>
+                    <li><a href="#research" onclick="filterByTopic('Quantum Physics')">⚛️ Room-Temperature Superconductors</a></li>
+                    <li><a href="#articles" onclick="filterByTopic('Biology')">🧬 CRISPR Gene Editing in 2026</a></li>
+                    <li><a href="#research" onclick="filterByTopic('Climate Science')">🌍 Carbon Capture Technologies</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Signup Widget -->
+            <div class="sidebar-widget newsletter-widget">
+                <h3>Weekly Science Digest</h3>
+                <p>Get the latest research breakthroughs and educational guides directly in your inbox.</p>
+                <form id="newsletterForm">
+                    <input type="email" placeholder="Your email address" required style="margin-bottom:0.5rem; width:100%;">
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Subscribe Free</button>
+                    <div id="newsletterStatus" class="form-status"></div>
+                </form>
+            </div>
+
+            <!-- Sidebar Google AdSense Box #2 -->
+            <div class="ad-container ad-sidebar">
+                <div class="ad-placeholder">
+                    <span class="ad-label">Advertisement</span>
+                    <div class="ad-content-box">Google AdSense 300x600 Half Page Ad Space</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">EduResearch</div>
+                <p>Empowering learners and researchers around the world through accessible education and open research compilation.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#research">Research Papers</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#resources">Learning Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#about">Open Access Policy</a></li>
+                    <li><a href="#about">Privacy & Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 EduResearch Portal. Demonstrational prototype created for rapid deployment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
